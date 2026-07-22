@@ -1,0 +1,238 @@
+<!doctype html>
+<html lang="ru">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="description" content="Личный сайт Ахмеда Гизатова" />
+    <title>Ахмед Гизатов — личный сайт</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&family=Playfair+Display:wght@600;700&display=swap" rel="stylesheet" />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <main>
+      <section class="hero" id="about">
+        <nav class="nav" aria-label="Основная навигация">
+          <a class="brand" href="#about">АГ<span>.</span></a>
+          <div class="nav-links">
+            <a href="#work">Работа</a>
+            <a href="#life">Интересы</a>
+            <a href="#contact">Контакты</a>
+          </div>
+        </nav>
+
+        <div class="hero-grid">
+          <div class="intro">
+            <p class="eyebrow">Личный сайт</p>
+            <h1>Ахмед<br /><em>Гизатов</em></h1>
+            <a class="button" href="#work">Узнать больше <span>↓</span></a>
+          </div>
+          <div class="portrait-wrap">
+            <!-- Замените photo.jpg на ваш файл фотографии в этой же папке. -->
+            <img class="portrait" src="photo.jpg" alt="Фотография Ахмеда Гизатова" onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';" />
+            <div class="photo-placeholder" aria-label="Место для фотографии">
+              <span>АГ</span>
+              <small>Добавьте<br />ваше фото</small>
+            </div>
+            <div class="stamp">Atyrau<br /><strong>KZ</strong></div>
+          </div>
+        </div>
+      </section>
+
+      <section class="section about-section">
+        <p class="eyebrow">Обо мне</p>
+        <div class="statement">
+          <h2>Ценю ясность в делах, ответственность в решениях и уважение к людям.</h2>
+          <p>Этот сайт — моя короткая профессиональная и личная визитка. Я открыт к диалогу, новым идеям и полезным знакомствам.</p>
+        </div>
+      </section>
+
+      <section class="section work-section" id="work">
+        <div class="section-heading">
+          <p class="eyebrow">Работа</p>
+          <h2>Телекоммуникации и связь</h2>
+        </div>
+        <div class="work-card">
+          <p class="number">01</p>
+          <div>
+            <h3>АО<br />«Казахтелеком»</h3>
+            <p>Региональный менеджер в компании «Казахтелеком». Работаю в сфере телекоммуникаций уже 5 лет; мне близки технологии, коммуникации и современный сервис.</p>
+          </div>
+          <span class="work-tag">5 лет опыта</span>
+        </div>
+        <p class="note">Здесь можно дополнить страницу вашей должностью, опытом и профессиональными достижениями.</p>
+      </section>
+
+      <section class="section weather-section" aria-labelledby="weather-title">
+        <div class="section-heading">
+          <p class="eyebrow">Погода</p>
+          <h2 id="weather-title">Сейчас в моих городах</h2>
+        </div>
+        <div class="weather-grid">
+          <article class="weather-card">
+            <div>
+              <p class="weather-city">Атырау</p>
+              <p class="weather-condition" id="atyrau-condition">Загружаем погоду…</p>
+            </div>
+            <div class="weather-value"><span id="atyrau-icon">☀</span><strong id="atyrau-temp">—°</strong></div>
+          </article>
+          <article class="weather-card">
+            <div>
+              <p class="weather-city">Актобе</p>
+              <p class="weather-condition" id="aktobe-condition">Загружаем погоду…</p>
+            </div>
+            <div class="weather-value"><span id="aktobe-icon">☀</span><strong id="aktobe-temp">—°</strong></div>
+          </article>
+          <article class="weather-card currency-card">
+            <div>
+              <p class="weather-city">Доллар США</p>
+              <p class="weather-condition" id="usd-date">Загружаем курс…</p>
+            </div>
+            <div class="weather-value"><span>$</span><strong id="usd-rate">— ₸</strong></div>
+          </article>
+          <article class="weather-card currency-card">
+            <div>
+              <p class="weather-city">Российский рубль</p>
+              <p class="weather-condition" id="rub-date">Загружаем курс…</p>
+            </div>
+            <div class="weather-value"><span>₽</span><strong id="rub-rate">— ₸</strong></div>
+          </article>
+        </div>
+        <p class="weather-note">Данные обновляются при открытии страницы. Погода: Open-Meteo; курс валют: актуальные рыночные данные.</p>
+      </section>
+
+      <section class="section chess-section" id="chess" aria-labelledby="chess-title">
+        <div class="section-heading chess-heading">
+          <div>
+            <p class="eyebrow">Шахматы</p>
+            <h2 id="chess-title">Мировой рейтинг FIDE</h2>
+          </div>
+          <p class="chess-champion">♛ Действующий чемпион мира<br /><strong>Гукеш Доммараджу</strong></p>
+        </div>
+        <div class="chess-grid">
+          <article class="chess-card leader">
+            <img src="https://image.lichess1.org/display?fmt=webp&amp;h=500&amp;op=thumbnail&amp;path=v6JPXmWyYhTI.webp&amp;sig=4b2b5199cfc1d9ff87810d7c10af8a74fe85256e&amp;w=500" alt="Магнус Карлсен" />
+            <div class="chess-card-info"><span>№ 1 · Норвегия</span><h3>Магнус<br />Карлсен</h3><strong>2823</strong></div>
+          </article>
+          <article class="chess-card">
+            <img src="https://image.lichess1.org/display?fmt=webp&amp;h=500&amp;op=thumbnail&amp;path=Hif5ohoGiHPZ.webp&amp;sig=fa71f0594833a61290626f11ab67459349a29f3c&amp;w=500" alt="Фабиано Каруана" />
+            <div class="chess-card-info"><span>№ 2 · США</span><h3>Фабиано<br />Каруана</h3><strong>2792</strong></div>
+          </article>
+          <article class="chess-card">
+            <img src="https://image.lichess1.org/display?fmt=webp&amp;h=500&amp;op=thumbnail&amp;path=DKk7D4U9ivZb.webp&amp;sig=5e2c2edb1347cfa053951ea481886c21e0c4f676&amp;w=500" alt="Хикару Накамура" />
+            <div class="chess-card-info"><span>№ 3 · США</span><h3>Хикару<br />Накамура</h3><strong>2792</strong></div>
+          </article>
+          <article class="chess-card">
+            <img src="https://wctour-images.worldchess.com/media/__sized__/fide_players/fide_player_14205483-ea32a0cc1d04f10d0ef485f88c83f506.webp" alt="Джавохир Синдаров" />
+            <div class="chess-card-info"><span>№ 4 · Узбекистан</span><h3>Джавохир<br />Синдаров</h3><strong>2777</strong></div>
+          </article>
+        </div>
+        <p class="chess-note">Классический рейтинг FIDE, июль 2026. <a href="https://ratings.fide.com/a_top.php" target="_blank" rel="noopener">Открыть актуальный рейтинг FIDE ↗</a></p>
+      </section>
+
+      <section class="section women-chess-section" aria-labelledby="women-chess-title">
+        <div class="section-heading chess-heading">
+          <div>
+            <p class="eyebrow">Шахматы</p>
+            <h2 id="women-chess-title">Женский мировой рейтинг FIDE</h2>
+          </div>
+          <p class="chess-champion">♛ Действующая чемпионка мира<br /><strong>Цзюй Вэньцзюнь</strong></p>
+        </div>
+        <div class="women-rating-grid">
+          <article class="women-rating-card first"><span class="rank">01</span><span class="flag">🇨🇳</span><h3>Хоу<br />Ифань</h3><p>Китай</p><strong>2596</strong></article>
+          <article class="women-rating-card"><span class="rank">02</span><span class="flag">🇨🇳</span><h3>Лэй<br />Тинцзе</h3><p>Китай</p><strong>2566</strong></article>
+          <article class="women-rating-card champion"><span class="rank">03</span><span class="flag">🇨🇳</span><h3>Цзюй<br />Вэньцзюнь</h3><p>Китай · чемпионка мира</p><strong>2560</strong></article>
+          <article class="women-rating-card"><span class="rank">04</span><span class="flag">🇨🇳</span><h3>Чжу<br />Цзиньэр</h3><p>Китай</p><strong>2550</strong></article>
+          <article class="women-rating-card kazakh"><span class="rank">05</span><span class="flag">🇰🇿</span><h3>Бибисара<br />Асаубаева</h3><p>Казахстан</p><strong>2538</strong></article>
+        </div>
+        <p class="chess-note">Классический рейтинг FIDE, июль 2026. <a href="https://ratings.fide.com/top.phtml?list=women" target="_blank" rel="noopener">Открыть актуальный женский рейтинг FIDE ↗</a></p>
+      </section>
+
+      <section class="section interests-section" id="life">
+        <div class="section-heading">
+          <p class="eyebrow">Вне работы</p>
+          <h2>Время для себя</h2>
+        </div>
+        <div class="interest-grid">
+          <article class="interest-card amber">
+            <span>01</span>
+            <h3>Шахматы</h3>
+            <p>Люблю игру, в которой важны стратегия, терпение и точный расчёт.</p>
+          </article>
+          <article class="interest-card blue">
+            <span>02</span>
+            <h3>Спорт</h3>
+            <p>Увлекаюсь футболом и болею за «Реал Мадрид» и футбольный клуб «Атырау».</p>
+          </article>
+          <article class="interest-card coral">
+            <span>03</span>
+            <h3>Время с семьёй</h3>
+            <p>Я отец сына и дочери. Самое важное — быть рядом с близкими, делиться моментами и поддерживать друг друга.</p>
+          </article>
+        </div>
+      </section>
+
+      <section class="contact" id="contact">
+        <p class="eyebrow">Связь</p>
+        <h2>Буду рад знакомству<br />и хорошему разговору.</h2>
+        <p class="contact-note">Напишите мне в Instagram — буду рад общению.</p>
+        <a class="button light" href="https://www.instagram.com/" target="_blank" rel="noopener">Instagram <span>↗</span></a>
+      </section>
+    </main>
+    <footer>© <span id="year"></span> Ахмед Гизатов</footer>
+    <script>
+      document.getElementById('year').textContent = new Date().getFullYear();
+
+      const weatherLabels = {
+        0: ['Ясно', '☀'], 1: ['Преимущественно ясно', '🌤'], 2: ['Переменная облачность', '⛅'],
+        3: ['Пасмурно', '☁'], 45: ['Туман', '🌫'], 48: ['Туман', '🌫'], 51: ['Морось', '🌦'],
+        53: ['Морось', '🌦'], 55: ['Морось', '🌦'], 61: ['Дождь', '🌧'], 63: ['Дождь', '🌧'],
+        65: ['Сильный дождь', '🌧'], 71: ['Снег', '🌨'], 73: ['Снег', '🌨'], 75: ['Снег', '🌨'],
+        80: ['Ливень', '🌧'], 81: ['Ливень', '🌧'], 82: ['Сильный ливень', '🌧'],
+        95: ['Гроза', '⛈'], 96: ['Гроза', '⛈'], 99: ['Гроза', '⛈']
+      };
+      async function loadWeather(city, latitude, longitude) {
+        const condition = document.getElementById(`${city}-condition`);
+        const temp = document.getElementById(`${city}-temp`);
+        const icon = document.getElementById(`${city}-icon`);
+        try {
+          const response = await fetch(`https://api.open-meteo.com/v1/forecast?latitude=${latitude}&longitude=${longitude}&current=temperature_2m,weather_code&timezone=auto`);
+          if (!response.ok) throw new Error('Weather request failed');
+          const data = await response.json();
+          const [label, emoji] = weatherLabels[data.current.weather_code] || ['Без уточнения', '◌'];
+          temp.textContent = `${Math.round(data.current.temperature_2m)}°`;
+          condition.textContent = label;
+          icon.textContent = emoji;
+        } catch {
+          condition.textContent = 'Не удалось обновить';
+          icon.textContent = '◌';
+        }
+      }
+      loadWeather('atyrau', 47.0955, 51.9234);
+      loadWeather('aktobe', 50.2839, 57.1670);
+
+      async function loadRates() {
+        const usdRate = document.getElementById('usd-rate');
+        const rubRate = document.getElementById('rub-rate');
+        const usdDate = document.getElementById('usd-date');
+        const rubDate = document.getElementById('rub-date');
+        try {
+          const response = await fetch('https://open.er-api.com/v6/latest/KZT');
+          if (!response.ok) throw new Error('Rates request failed');
+          const data = await response.json();
+          const formatter = new Intl.NumberFormat('ru-KZ', { minimumFractionDigits: 2, maximumFractionDigits: 2 });
+          usdRate.textContent = `${formatter.format(1 / data.rates.USD)} ₸`;
+          rubRate.textContent = `${formatter.format(1 / data.rates.RUB)} ₸`;
+          const updated = data.time_last_update_utc ? new Date(data.time_last_update_utc).toLocaleDateString('ru-KZ') : 'Актуальный курс';
+          usdDate.textContent = `1 USD · обновлено ${updated}`;
+          rubDate.textContent = `1 RUB · обновлено ${updated}`;
+        } catch {
+          usdDate.textContent = 'Не удалось обновить';
+          rubDate.textContent = 'Не удалось обновить';
+        }
+      }
+      loadRates();
+    </script>
+  </body>
+</html>
